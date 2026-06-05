@@ -19,7 +19,7 @@ When you start a new decision, Decision Recall searches your history semanticall
 | -------- | ----------------- |
 | Mobile   | Flutter           |
 | Backend  | Node.js + Express |
-| Database | MySQL             |
+| Database | PostgreSQL        |
 | AI       | Claude API        |
 
 ## Project Structure
