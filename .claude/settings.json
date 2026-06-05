@@ -1,0 +1,70 @@
+{
+  "mcpServers": {
+    "postgres": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-postgres", "postgresql://localhost/decision_recall"]
+    },
+    "flutter-mcp-toolkit": {
+      "command": "/usr/local/bin/flutter-mcp-toolkit-server",
+      "args": [
+        "--dart-vm-host", "localhost",
+        "--dart-vm-port", "8181",
+        "--resources", "true",
+        "--images", "true",
+        "--dumps", "false",
+        "--dynamics", "true",
+        "--log-level", "error"
+      ]
+    },
+    "express-rest-api": {
+      "command": "npx",
+      "args": ["expressjs-mcp", "--url", "http://localhost:3000/mcp"]
+    },
+    "figma": {
+      "command": "npx",
+      "args": ["figma-mcp"],
+      "env": {
+        "FIGMA_API_KEY": "${FIGMA_API_KEY}"
+      }
+    },
+    "sequential-thinking": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-sequential-thinking"]
+    },
+    "fetch": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-fetch"]
+    },
+    "dart": {
+      "command": "/Users/macpro/Development/flutter/bin/dart",
+      "args": ["mcp-server"]
+    },
+    "github": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-github"],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "${GITHUB_TOKEN}"
+      }
+    }
+  },
+  "permissions": {
+    "allow": [
+      "Bash(npm:*)",
+      "Bash(npx:*)",
+      "Bash(node:*)",
+      "Bash(/Users/macpro/Development/flutter/bin/flutter:*)",
+      "Bash(/Users/macpro/Development/flutter/bin/dart:*)",
+      "Bash(psql:*)",
+      "Bash(git:*)",
+      "Bash(curl:*)",
+      "Bash(lsof:*)",
+      "Bash(kill:*)",
+      "Bash(open:*)",
+      "Bash(/Users/macpro/Development/sdk/platform-tools/adb:*)",
+      "Bash(pod:*)",
+      "Bash(xcodebuild:*)",
+      "Bash(xcrun:*)",
+      "Bash(brew:*)"
+    ]
+  }
+}
